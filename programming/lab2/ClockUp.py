@@ -7,9 +7,8 @@ b = input("Введите имя результирующего файла: ")
 if not os.path.exists(a):
     print("Файл не найден")
 else:
-    f = open(a, "r")
-    g = f.read()
-    f.close()
+    with open(a, "r", encoding="utf-8") as f:
+        g = f.read()
 
     h = g.split()
     k = []
@@ -17,8 +16,7 @@ else:
         if m[0] == c or m[0] == c.lower():
             k.append(m)
 
-    f = open(b, "w")
-    for m in k:
-        f.write(m + "\n")
-    f.close()
+    with open(b, "w", encoding="utf-8") as f:
+        for m in k:
+            f.write(m + "\n")
     print("Готово")
