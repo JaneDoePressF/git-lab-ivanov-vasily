@@ -30,3 +30,4 @@ def long_words(text):
 print(ideal_gas(p=100000, v=0.025, n=1, t=None))
 print(remove_stop_words("это простой текст для проверки", stop_words=["это", "для"]))
 print(long_words("это простой текст для проверки"))
+# Примеры вызова функций
