@@ -15,11 +15,11 @@ def remove_stop_words(text, **kwargs):
     """Удаляет из текста слова, перечисленные в параметре stop_words."""
     stop_words = kwargs.get("stop_words", [])
     words = text.split()
-    result = []
+    filtered_words = []
     for word in words:
         if word not in stop_words:
-            result.append(word)
-    return " ".join(result)
+            filtered_words.append(word)
+    return " ".join(filtered_words)
 
 
 def long_words(text):
