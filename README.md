@@ -7,12 +7,16 @@ git-lab-ivanov-vasily
 # 
 
 
+
 # Студент: Иванов Василий, группа ФМ-14-26 — версия из main
+
 =======
+
 # Студент: Иванов Василий, группа ФМ-14-26 — версия из ветки
 
 # Студент: Иванов Василий, группа ФМ-14-26 — итоговая версия
- 
+
+
 
 # \## Содержание
 
@@ -32,5 +36,11 @@ git-lab-ivanov-vasily
 
 # \- \[Система контроля версий. Git/Gitlab](certificates/course-1.png) — Stepik (скриншот о завершении)
 
-# \- \[Основы Git и GitHub](certificates/course-2.pdf) — Stepik (сертификат)
+\- \[Основы Git и GitHub](certificates/course-2.pdf) — Stepik (сертификат)
+## Страница проекта
+===
+
+# 
+
+# Страница проекта: https://janedoepressf.github.io/git-lab-ivanov-vasily/
 
