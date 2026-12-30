@@ -18,5 +18,13 @@ git-lab-ivanov-vasily
 
 # \- certificates/ — сертификаты о прохождении курсов
 
-# \- docs/ — страница проекта
+\- docs/ — страница проекта
+## Пройденные курсы
+===
+
+# 
+
+# \- \[Система контроля версий. Git/Gitlab](certificates/course-1.png) — Stepik (скриншот о завершении)
+
+# \- \[Основы Git и GitHub](certificates/course-2.pdf) — Stepik (сертификат)
 
